@@ -22,7 +22,7 @@ A finite-energy flow follows the top of a sequence of strips. A short right step
 
 [Almost sure escape on a recurrent graph](https://github.com/ffxrqyzby954-create/Decreasing-Networks) treats the other direction of the problem. The two papers share the bounded-degree construction. Each includes the necessary estimates.
 
-This is an AI-assisted, unrefereed proof. Independent checks of the record estimates, the unchanged bottom links and the deterministic schedule are welcome.
+This proof has not been peer reviewed. Independent checks of the record estimates, the unchanged bottom links and the deterministic schedule are welcome.
 
 Build with `latexmk -pdf Transient_Graph.tex` using TeX Live.
 
